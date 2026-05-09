@@ -1,6 +1,3 @@
-<table>
-<tr><td valign="top" width="55%">
-
 ### 方先生
 
 M.Eng. student at Zhejiang University, somewhere between finishing my thesis and convincing myself I understand attention mechanisms. I work on things at the intersection of vision, language, and speech — specifically: why are these models so slow, and can we make them not slow.
@@ -16,15 +13,6 @@ Currently a member of the CCNT Lab, where we build and break multimodal systems.
 - Evaluating speech LLMs systematically with [SpeechLLM-Bench](https://github.com/falenai/speechllm-bench)
 - Cleaning messy web-scraped data with [vl-data-engine](https://github.com/falenai/vl-data-engine)
 - Reading every paper on KV-cache compression that shows up on arxiv
-
-</td><td valign="top" width="45%">
-
-<img src="https://github-readme-stats.vercel.app/api?username=falenai&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" width="100%" />
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=falenai&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" width="100%" />
-
-</td></tr>
-</table>
 
 ---
 
@@ -53,15 +41,11 @@ On the speech side: as speech-integrated LLMs become mainstream, I think we need
 
 ## 📌 Projects
 
-<a href="https://github.com/falenai/LightVLM">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=falenai&repo=LightVLM&theme=tokyonight&hide_border=true" />
-</a>
-<a href="https://github.com/falenai/speechllm-bench">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=falenai&repo=speechllm-bench&theme=tokyonight&hide_border=true" />
-</a>
-<a href="https://github.com/falenai/vl-data-engine">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=falenai&repo=vl-data-engine&theme=tokyonight&hide_border=true" />
-</a>
+| Repo | Description |
+|------|-------------|
+| [LightVLM](https://github.com/falenai/LightVLM) | Efficient VLM inference via dynamic visual token pruning — 2-5× faster prefill with minimal accuracy drop |
+| [speechllm-bench](https://github.com/falenai/speechllm-bench) | Unified evaluation benchmark for speech LLMs: ASR, emotion recognition, speech translation, TTS quality |
+| [vl-data-engine](https://github.com/falenai/vl-data-engine) | Scalable pipeline for cleaning VL pretraining data — filtering, deduplication, bilingual augmentation |
 
 ---
 
